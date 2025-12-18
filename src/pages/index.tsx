@@ -310,7 +310,7 @@ const HomePage = () => {
             className='relative w-full max-w-[1000px] aspect-[16/9] bg-white rounded-xl overflow-hidden shadow-2xl'
           >
             <img
-              src='/assets/images/main-image.jpg'
+              src='/assets/images/main-image.png'
               alt='Template'
               className='absolute inset-0 w-full h-full object-cover'
             />
@@ -322,13 +322,13 @@ const HomePage = () => {
             /> */}
 
             {imageUrl && (
-              <div className='absolute top-[35.5%] left-[5.4%] w-[21%] aspect-square'>
+              <div className='absolute top-[32.5%] left-[4.84%] w-[21%] aspect-square'>
                 <img src={imageUrl} alt='Uploaded' className='w-full h-full object-cover rounded-full' />
               </div>
             )}
 
             {formData.hoVaTen && (
-              <div className='absolute top-[78%] left-[6.8%] w-[19%] text-center flex items-center justify-center'>
+              <div className='absolute top-[76%] left-[5.8%] w-[19%] text-center flex items-center justify-center'>
                 <p
                   className='text-white font-bold text-[5px] sm:text-[10px] md:text-[10px] lg:text-[12px] uppercase leading-tight whitespace-nowrap'
                   style={{
@@ -342,7 +342,7 @@ const HomePage = () => {
               </div>
             )}
 
-            <div className='absolute top-[82%] left-[6.88%] w-[19%] flex flex-col items-center gap-[2px] sm:gap-1'>
+            <div className='absolute top-[80%] left-[5.88%] w-[19%] flex flex-col items-center gap-[2px] sm:gap-1'>
               {formData.chucVu && (
                 <p
                   className='text-white text-[5px] sm:!text-[10px] md:text-[6px] lg:text-[7px] text-center leading-tight'
@@ -387,8 +387,8 @@ const HomePage = () => {
             </div>
 
             {formData.loiNhan && (
-              <div className='absolute top-[33%] sm:top-[26%] lg:top-[34%] md:top-[27%] left-[35.5%] right-[8%] p-3 sm:p-4 md:p-5'>
-                <div className='text-white text-[5px] sm:text-[6px] md:text-[8px] lg:text-[13px] leading-relaxed break-words text-justify'>
+              <div className='absolute top-[31%] sm:top-[26%] lg:top-[33%] md:top-[30%] left-[34.5%] right-[8%] p-3 sm:p-4 md:p-5'>
+                <div className='text-white text-[5px] sm:text-[6px] md:text-[10px] lg:text-[13px] leading-relaxed break-words text-justify'>
                   {formData.loiNhan.split('\n').map((line, index) => (
                     <p key={index} className={index > 0 ? 'mt-[1.2px] sm:mt-3 md:mt-4 lg:mt-1' : ''}>
                       {line}
